@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IFJ ONG</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="container nav-container">
+
+        <div class="logo">
+            <span class="logo-circle">IFJ</span>
+            <div>
+                <h3>IFJ ONG</h3>
+                <p>Innovation Fait la Jeunesse</p>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <ul class="nav-links">
+                <li><a href="index.html" >Accueil</a></li>
+                <li><a href="ong-actions.html" >L’ONG & Nos Actions</a></li>
+                <li><a href="contact-engagement.html" class="active">Contact & Engagement</a></li>
+            </ul>
+        </nav>
+
+        <a href="contact-engagement.html" class="btn-support">Nous soutenir</a>
+
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+         </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ONG & ACTIONS ================= -->
+
+<section class="page-hero">
+
+    <div class="page-hero-overlay"></div>
+
+    <div class="container page-hero-content">
+        <h1>Contact & Engagement</h1>
+        <p>Ensemble, construisons un meilleur avenir</p>
+    </div>
+
+</section>
+
+
+<!-- ================= NOS COORDONNÉES ================= -->
+
+<section class="contact-info-section">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Nos Coordonnées</h2>
+      <p>N'hésitez pas à nous contacter</p>
+    </div>
+
+    <div class="contact-cards">
+
+      <!-- Adresse -->
+      <div class="contact-card">
+        <div class="contact-icon green">
+          <img src="images/icons/location.png" alt="Adresse">
+        </div>
+
+        <h3>Adresse</h3>
+        <p>Département du Zou<br>Bénin, Afrique de l’Ouest</p>
+      </div>
+
+      <!-- Téléphone -->
+      <div class="contact-card">
+        <div class="contact-icon blue">
+          <img src="images/icons/phone.png" alt="Téléphone">
+        </div>
+
+        <h3>Téléphone</h3>
+        <p>+229 01 96 779 721<br>+229 01 95 045 736</p>
+      </div>
+
+      <!-- Email -->
+      <div class="contact-card">
+        <div class="contact-icon orange">
+          <img src="images/icons/mail.png" alt="Email">
+        </div>
+
+        <h3>Email</h3>
+        <p>contact@ifjong.org<br>info@ifjong.org</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= RÉSEAUX SOCIAUX ================= -->
+
+<section class="social-section">
+  <div class="container">
+
+    <div class="social-card">
+
+      <h3>Suivez-nous sur les réseaux sociaux</h3>
+
+      <div class="social-icons">
+
+        <a href="#" class="social-link">
+          <img src="images/icons/facebook.png" alt="Facebook">
+        </a>
+
+        <a href="#" class="social-link">
+          <img src="images/icons/instagram.png" alt="Instagram">
+        </a>
+
+        <a href="#" class="social-link">
+          <img src="images/icons/linkedin.png" alt="Linkedin">
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= IFJ CONTACT + LOCALISATION ================= -->
+
+<section class="ifj-contact-section">
+
+  <div class="ifj-contact-container">
+
+    <!-- ================= FORMULAIRE ================= -->
+    <div class="ifj-form-wrapper">
+
+      <h2 class="ifj-section-title">Envoyez-nous un message</h2>
+      <p class="ifj-section-subtitle">
+        Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.
+      </p>
+
+      <form action="https://formspree.io/f/xlgbojza" method="POST" class="ifj-contact-form">
+
+        <input type="hidden" name="_subject" value="Nouveau message IFJ ONG">
+        <input type="hidden" name="_captcha" value="false">
+
+        <div class="ifj-form-group">
+          <label>Nom complet *</label>
+          <input type="text" name="name" placeholder="Votre nom complet" required>
+        </div>
+
+        <div class="ifj-form-group">
+          <label>Email *</label>
+          <input type="email" name="email" placeholder="votre.email@exemple.com" required>
+        </div>
+
+        <div class="ifj-form-group">
+          <label>Téléphone</label>
+          <input type="tel" name="phone" placeholder="+229 XX XX XX XX">
+        </div>
+
+        <div class="ifj-form-group">
+          <label>Sujet *</label>
+          <select name="subject" required>
+            <option value="">Sélectionnez un sujet</option>
+            <option>Demande d'information</option>
+            <option>Partenariat</option>
+            <option>Don / Soutien</option>
+            <option>Bénévolat</option>
+          </select>
+        </div>
+
+        <div class="ifj-form-group">
+          <label>Message *</label>
+          <textarea name="message" placeholder="Votre message..." required></textarea>
+        </div>
+
+        <button type="submit" class="ifj-submit-btn">
+          <img src="assets/icons/send.png" alt="">
+          Envoyer le message
+        </button>
+
+      </form>
+    </div>
+
+
+    <!-- ================= LOCALISATION ================= -->
+    <div class="ifj-location-wrapper">
+
+      <h2 class="ifj-section-title">Notre localisation</h2>
+      <p class="ifj-section-subtitle">
+        IFJ ONG est basée dans le département du Zou, au centre du Bénin.
+        Nous intervenons dans 8 communes de la région.
+      </p>
+
+      <div class="ifj-map-box">
+        <img src="images/about.jpg" alt="">
+        <div class="ifj-map-overlay">
+          <img src="assets/icons/location.png" alt="">
+          <span>Département du Zou <br> Bénin, Afrique de l'Ouest</span>
+        </div>
+      </div>
+
+      <div class="ifj-hours-box">
+        <h3>Heures d'ouverture</h3>
+
+        <div class="ifj-hour-row">
+          <span>Lundi - Vendredi</span>
+          <strong>8h00 - 17h00</strong>
+        </div>
+
+        <div class="ifj-hour-row">
+          <span>Samedi</span>
+          <strong>9h00 - 13h00</strong>
+        </div>
+
+        <div class="ifj-hour-row">
+          <span>Dimanche</span>
+          <strong class="ifj-closed">Fermé</strong>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= IFJ COMMENT NOUS SOUTENIR ================= -->
+
+<section class="ifj-support-section">
+
+  <div class="ifj-support-container">
+
+    <div class="ifj-support-header">
+      <h2>Comment nous soutenir</h2>
+      <p>Plusieurs façons de contribuer à notre mission</p>
+    </div>
+
+    <div class="ifj-support-cards">
+
+      <!-- ================= DON ================= -->
+      <div class="ifj-support-card">
+
+        <div class="ifj-card-top ifj-orange">
+          <img src="assets/icons/don.png" alt="">
+          <h3>Faire un don</h3>
+          <p>
+            Soutenez nos projets et changez la vie de milliers de jeunes et de femmes au Bénin.
+          </p>
+        </div>
+
+        <div class="ifj-card-body">
+          <h4>Avantages:</h4>
+
+          <ul>
+            <li><img src="images/icons/qualite.png" alt=""> Impact social direct et mesurable</li>
+            <li><img src="images/icons/qualite.png" alt=""> Reçu fiscal pour votre don</li>
+            <li><img src="images/icons/qualite.png" alt=""> Rapport annuel d’activités</li>
+            <li><img src="images/icons/qualite.png" alt=""> Reconnaissance publique si souhaité</li>
+          </ul>
+
+          <a href="#" class="ifj-card-btn">Faire un don maintenant</a>
+        </div>
+
+      </div>
+
+
+      <!-- ================= BÉNÉVOLE ================= -->
+      <div class="ifj-support-card">
+
+        <div class="ifj-card-top ifj-green">
+          <img src="assets/icons/volunteer.png" alt="">
+          <h3>Devenir bénévole</h3>
+          <p>
+            Rejoignez notre équipe et participez activement à nos programmes sur le terrain.
+          </p>
+        </div>
+
+        <div class="ifj-card-body">
+          <h4>Avantages:</h4>
+
+          <ul>
+            <li><img src="images/icons/qualite.png" alt=""> Formation et accompagnement</li>
+            <li><img src="images/icons/qualite.png" alt=""> Expérience enrichissante</li>
+            <li><img src="images/icons/qualite.png" alt=""> Certificat de bénévolat</li>
+            <li><img src="images/icons/qualite.png" alt=""> Réseau professionnel</li>
+          </ul>
+
+          <a href="#" class="ifj-card-btn">Postuler comme bénévole</a>
+        </div>
+
+      </div>
+
+
+      <!-- ================= PARTENAIRE ================= -->
+      <div class="ifj-support-card">
+
+        <div class="ifj-card-top ifj-blue">
+          <img src="assets/icons/partner.png" alt="">
+          <h3>Devenir partenaire</h3>
+          <p>
+            Établissez un partenariat stratégique avec IFJ ONG pour amplifier votre impact social.
+          </p>
+        </div>
+
+        <div class="ifj-card-body">
+          <h4>Avantages:</h4>
+
+          <ul>
+            <li><img src="images/icons/qualite.png" alt=""> Visibilité accrue</li>
+            <li><img src="images/icons/qualite.png" alt=""> Projets co-construits</li>
+            <li><img src="images/icons/qualite.png" alt=""> Expertise terrain</li>
+            <li><img src="images/icons/qualite.png" alt=""> Impact durable</li>
+          </ul>
+
+          <a href="#" class="ifj-card-btn">Proposer un partenariat</a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= IFJ NOS PARTENAIRES ================= -->
+
+<section class="ifj-partners-section">
+
+  <div class="ifj-partners-container">
+
+    <div class="ifj-partners-header">
+      <h2>Nos Partenaires</h2>
+      <p>Ils nous font confiance et soutiennent notre mission</p>
+    </div>
+
+    <div class="ifj-partners-grid">
+
+      <!-- PARTENAIRE 1 -->
+      <div class="ifj-partner-card">
+        <div class="ifj-partner-icon">
+          <img src="images/icons/users.png" alt="">
+        </div>
+        <div class="ifj-partner-content">
+          <h3>OIF</h3>
+          <span>Institution internationale</span>
+          <p>
+            Partenariat pour la promotion de la langue française et le développement de projets culturels.
+          </p>
+        </div>
+      </div>
+
+      <!-- PARTENAIRE 2 -->
+      <div class="ifj-partner-card">
+        <div class="ifj-partner-icon">
+          <img src="images/icons/users.png" alt="">
+        </div>
+        <div class="ifj-partner-content">
+          <h3>SAPROD ONG</h3>
+          <span>ONG locale</span>
+          <p>
+            Collaboration dans le domaine du développement communautaire et de l’entrepreneuriat.
+          </p>
+        </div>
+      </div>
+
+      <!-- PARTENAIRE 3 -->
+      <div class="ifj-partner-card">
+        <div class="ifj-partner-icon">
+          <img src="images/icons/users.png" alt="">
+        </div>
+        <div class="ifj-partner-content">
+          <h3>SHALOL BUSINESS</h3>
+          <span>Entreprise privée</span>
+          <p>
+            Partenariat pour le financement et l’accompagnement des jeunes entrepreneurs.
+          </p>
+        </div>
+      </div>
+
+      <!-- PARTENAIRE 4 -->
+      <div class="ifj-partner-card">
+        <div class="ifj-partner-icon">
+          <img src="images/icons/users.png" alt="">
+        </div>
+        <div class="ifj-partner-content">
+          <h3>CSB TEAM</h3>
+          <span>Cabinet de conseil</span>
+          <p>
+            Expertise en gestion de projets et formation professionnelle.
+          </p>
+        </div>
+      </div>
+
+      <!-- PARTENAIRE 5 -->
+      <div class="ifj-partner-card">
+        <div class="ifj-partner-icon">
+          <img src="images/icons/users.png" alt="">
+        </div>
+        <div class="ifj-partner-content">
+          <h3>SOLEIL ONG</h3>
+          <span>ONG internationale</span>
+          <p>
+            Partenariat dans les domaines de l’agriculture durable.
+          </p>
+        </div>
+      </div>
+
+      <!-- PARTENAIRE 6 -->
+      <div class="ifj-partner-card">
+        <div class="ifj-partner-icon">
+          <img src="images/icons/users.png" alt="">
+        </div>
+        <div class="ifj-partner-content">
+          <h3>LWD ONG</h3>
+          <span>ONG régionale</span>
+          <p>
+            Collaboration pour la protection de l’environnement.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- ================= IFJ CTA MISSION ================= -->
+
+<section class="ifj-cta-section">
+
+  <div class="ifj-cta-container">
+
+    <h2>Rejoignez notre mission</h2>
+
+    <p>
+      Ensemble, construisons un avenir meilleur pour la jeunesse béninoise.
+      Votre soutien peut changer des vies.
+    </p>
+
+    <div class="ifj-cta-buttons">
+      <a href="#" class="ifj-cta-btn primary">Nous contacter</a>
+      <a href="#" class="ifj-cta-btn secondary">En savoir plus</a>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+<div class="container footer-container">
+
+<!-- COLONNE 1 : LOGO + DESCRIPTION -->
+
+<div class="footer-col">
+
+<div class="footer-logo">
+<span class="logo-circle">IFJ</span>
+<span>IFJ ONG</span>
+</div>
+
+<p>
+ONG engagée pour l’autonomisation des jeunes et des femmes au Bénin depuis 2010.
+</p>
+
+<div class="footer-socials">
+
+<a href="#">
+<img src="images/icons/facebook.png" alt="Facebook">
+</a>
+
+<a href="#">
+<img src="images/icons/instagram.png" alt="Instagram">
+</a>
+
+<a href="#">
+<img src="images/icons/linkedin.png" alt="LinkedIn">
+</a>
+
+</div>
+
+</div>
+
+<!-- COLONNE 2 : LIENS RAPIDES -->
+
+<div class="footer-col">
+<h4>Liens rapides</h4>
+
+<ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="ong-actions.html">Nos Actions</a></li>
+<li><a href="domaines.html">Domaines d'intervention</a></li>
+<li><a href="realisations.html">Réalisations</a></li>
+<li><a href="contact-engagement.html">Contact</a></li>
+</ul>
+
+</div>
+
+<!-- COLONNE 3 : DOMAINES -->
+
+<div class="footer-col">
+<h4>Nos domaines</h4>
+
+<ul>
+<li><a href="#">Éducation & Entrepreneuriat</a></li>
+<li><a href="#">Environnement</a></li>
+<li><a href="#">Culture</a></li>
+<li><a href="#">Droits de l’homme</a></li>
+<li><a href="#">Agriculture</a></li>
+</ul>
+
+</div>
+
+<!-- COLONNE 4 : CONTACT -->
+
+<div class="footer-col">
+    <h4>Contact</h4>
+
+    <ul class="footer-contact">
+
+        <li>
+            <img src="images/icons/location.png" alt="">
+            Département du Zou, Bénin
+        </li>
+
+        <li>
+            <img src="images/icons/phone.png" alt="">
+            +229 01 96 779 721 <br> +229 01 95 045 736 
+        </li>
+
+        <li>
+            <img src="images/icons/mail.png" alt="">
+            contact@ifjong.org
+        </li>
+
+    </ul>
+
+</div>
+
+</div>
+
+<!-- BAS FOOTER -->
+
+<div class="footer-bottom">
+<p>
+© <span id="year"></span> IFJ ONG - Innovation fait la jeunesse. Tous droits réservés.
+</p>
+
+</div>
+
+</footer>
+
+
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
